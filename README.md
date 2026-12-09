@@ -16,6 +16,24 @@ One rider message often mixes three tasks: checking a trip, understanding the re
 
 **Out of scope:** real refunds, real ticketing systems, public deployment.
 
+## Repository structure
+
+```
+Wasil/
+├── README.md
+├── Afnan_Wasil_Sdaia_D1.ipynb
+├── Afnan_Wasil_Sdaia_D2.ipynb
+├── Afnan_Wasil_Sdaia_D3.ipynb
+├── Afnan_Wasil_Sdaia_D4.ipynb
+├── student_service.py
+├── project.json
+├── docs/
+└── checkpoints/
+    ├── Wasil_Day1.zip
+    ├── Wasil_Day2.zip
+    ├── Wasil_Day3.zip
+    └── Wasil_Day4.zip
+```
 
 ## Project Progress
 
@@ -85,6 +103,10 @@ Results come from the simulator on synthetic data.
 - Weakest area: grounded answers (11/16). In all 5 failures Wasil answered instead of abstaining and the citation or fact did not match.
 - Abstention was tuned on small samples (30 questions).
 - A real service would need a live model, verified trip and policy sources, ticket permissions, and a staff referral path.
+
+## Dataset
+
+Synthetic data from the SDAIA Academy AE-203 course: https://github.com/SDAIAAcademy/ae-203
 
 ## Course Labs
 
