@@ -55,10 +55,6 @@ Wasil/
    ```
 3. Run each day's section from the top. No API key needed.
 
-**Service (Day 4):** `python student_service.py` (runs on http://127.0.0.1:8000)
-- `GET /health` returns status, mode, and team name
-- `POST /ask` takes `{"text": "...", "received": "YYYY-MM-DD"}` and returns the answer, citations, abstained flag, and AI disclosure. Empty or invalid input returns `422`.
-
 ## Examples
 
 **Trip + complaint (English)**
